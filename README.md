@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Yao Meng 👋
 
-<!--
-**mengyaoshuo/mengyaoshuo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Econometrics & Data Analytics | Software Engineer @ AXA Life Insurance
+M.Econ in Economics, Waseda University | B.A. in Finance, Shandong University
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Research & Academic Interests
+* Applied Microeconomics & Environmental Economics
+* Panel Data Analysis, Causal Inference, and Empirical Modeling
+* Automated Data Pipelines & Large-scale Financial/Micro Data Extraction
+
+### 🛠 Tech Stack
+* **Econometrics & Data Science:** Stata, R, Python (Pandas, NumPy, Statsmodels, Selenium), SQL
+* **Software Development:** Java, Git, Linux/Bash, Database Design
+
+### 📌 Featured Repositories
+* **[Research Project Name]**: Empirical analysis code using Stata/Python for panel data econometrics.
+* **[Data Extraction Pipeline]**: Python scripts for scraping and cleaning unstructured environmental/financial datasets.
